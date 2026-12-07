@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Russian Stem Search
- * Plugin URI:  https://github.com/jekfev/ru-stem-search
+ * Plugin URI:  https://github.com/zhekasystema/ru-stem-search
  * Description: Быстрый поиск WordPress по основам русских слов (стеммер Snowball) на полнотекстовом индексе MySQL. «Дорога», «дороги», «дорогу» дают один результат; заголовок весит больше текста.
  * Version:     1.1.0
  * Requires at least: 5.0
